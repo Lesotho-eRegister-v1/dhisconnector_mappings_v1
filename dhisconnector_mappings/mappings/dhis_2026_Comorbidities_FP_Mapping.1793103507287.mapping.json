@@ -1,0 +1,84 @@
+{
+    "name": "dhis_2026_Comorbidities_FP_Mapping",
+    "periodType": "Monthly",
+    "created": 1793103507287,
+    "dataSetUID": "lIrRoBVgmAA",
+    "periodIndicatorReportGUID": "a51f0de6-fa04-4b16-aa3b-24f4a74c1cea",
+
+    "elements": [
+        {
+            "indicator": "InjecNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "WyURlQknDa4"
+        },
+        {
+            "indicator": "InjecRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "PfFvC6DoUdM"
+        },
+        {
+            "indicator": "condomsNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Jdl94J3Xr8B"
+        },
+        {
+            "indicator": "condomsRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Jx082lB2Fnu"
+        },
+        {
+            "indicator": "implantNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "AtuRkDVW0Za"
+        },
+        {
+            "indicator": "implantRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "xc9oki87eTn"
+        },
+        {
+            "indicator": "iucdNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "eYlYVrQ5k8o"
+        },
+        {
+            "indicator": "iucdRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "pKmN6V6kNxE"
+        },
+        {
+            "indicator": "otherFPNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "cxmAN8yxAsu"
+        },
+        {
+            "indicator": "otherFPRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Cm5RW5vDDBE"
+        },
+        {
+            "indicator": "pillsNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "IIEbXogQluZ"
+        },
+        {
+            "indicator": "pillsRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "j4Uig0TGJ6L"
+        },
+        {
+            "indicator": "FcondomNew",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "wJqXNOhC86B"
+        },
+        {
+            "indicator": "FcondomRev",
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "cwqE0DyZzOh"
+        }
+    ]
+
+
+    
+    
+}

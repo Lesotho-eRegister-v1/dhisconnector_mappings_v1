@@ -1,0 +1,371 @@
+{
+    "name": "dhis_2026_Children_ARV_Regimen_2ndLine_mapping",
+    "periodType": "Monthly",
+    "created": 1793101782642,
+    "dataSetUID": "lIrRoBVgmAA",
+    "periodIndicatorReportGUID": "dffce2c4-7adc-497e-8216-fa138d0201b1",
+
+
+    "elements": [
+        {
+            "indicator": "5A0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "lHlAHma64UQ"
+        },
+        {
+            "indicator": "5A10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "CEsRKE9sRFJ"
+        },
+        {
+            "indicator": "5A14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "x3mcz9kZodX"
+        },
+        {
+            "indicator": "5A20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "V2ZuLN9Ljc6"
+        },
+        {
+            "indicator": "5A25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "FLXi2kMufHE"
+        },
+        {
+            "indicator": "5A35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "wGO0SyKDQbE"
+        },
+        {
+            "indicator": "5A4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "uF17T2OUrwa"
+        },
+        {
+            "indicator": "5A6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "e1WWPML6Hpa"
+        },
+        {
+            "indicator": "5B0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "FLlhhzJDCes"
+        },
+        {
+            "indicator": "5B10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "N25q3kRPYYu"
+        },
+        {
+            "indicator": "5B14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "meG7yjBYdI4"
+        },
+        {
+            "indicator": "5B20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "ZPw4GMBEqUv"
+        },
+        {
+            "indicator": "5B25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "f4zCog8ajxt"
+        },
+        {
+            "indicator": "5B35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "hjYpM0yGHtm"
+        },
+        {
+            "indicator": "5B4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Pllw8bGIzST"
+        },
+        {
+            "indicator": "5B6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "nowavIl0mEX"
+        },
+        {
+            "indicator": "5C0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "jNo9ghUOvY7"
+        },
+        {
+            "indicator": "5C10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "ghYXpTEEgpD"
+        },
+        {
+            "indicator": "5C14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "dBtp4biDE2y"
+        },
+        {
+            "indicator": "5C20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "qoAVJV5UIob"
+        },
+        {
+            "indicator": "5C25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "LJbamETZudl"
+        },
+        {
+            "indicator": "5C35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "xD6PEZ3CD7c"
+        },
+        {
+            "indicator": "5C4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "HwZGfVs39MG"
+        },
+        {
+            "indicator": "5C6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "TVWVFeSN2lX"
+        },
+        {
+            "indicator": "5D0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "q9G9QlIlkjJ"
+        },
+        {
+            "indicator": "5D10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "YF9SfLEJvpH"
+        },
+        {
+            "indicator": "5D14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "joh9ZMfcys4"
+        },
+        {
+            "indicator": "5D20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "TkyC0455shT"
+        },
+        {
+            "indicator": "5D25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "CkYl8hKOn8p"
+        },
+        {
+            "indicator": "5D35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Mwsybkfci19"
+        },
+        {
+            "indicator": "5D4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "VRItfxASVGO"
+        },
+        {
+            "indicator": "5D6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "dVn5xKHiUHU"
+        },
+        {
+            "indicator": "5E0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "o5jLQQXOhXz"
+        },
+        {
+            "indicator": "5E10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "yot7Dq0qYk2"
+        },
+        {
+            "indicator": "5E14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "TqrBxIM6No4"
+        },
+        {
+            "indicator": "5E20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "FVMdvidyfwB"
+        },
+        {
+            "indicator": "5E25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Dy9yXYGXxeF"
+        },
+        {
+            "indicator": "5E35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "tHeHkS437Kc"
+        },
+        {
+            "indicator": "5E4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "UkkW0yfxTT4"
+        },
+        {
+            "indicator": "5E6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "tuDZXJO1PwV"
+        },
+        {
+            "indicator": "5F0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "yUI67ti93I0"
+        },
+        {
+            "indicator": "5F10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "LVH09k6Oc2o"
+        },
+        {
+            "indicator": "5F14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Ypi9QOG1Fxl"
+        },
+        {
+            "indicator": "5F20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "SZNVBrvnHoI"
+        },
+        {
+            "indicator": "5F25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "iMqPwipBDoU"
+        },
+        {
+            "indicator": "5F35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "WNC2jrrk9ED"
+        },
+        {
+            "indicator": "5F4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "nwWFTI46ri3"
+        },
+        {
+            "indicator": "5F6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "kMANUEZXOcL"
+        },
+        {
+            "indicator": "5G0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "VYByC8mo7Vi"
+        },
+        {
+            "indicator": "5G10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "XSZyi8rNGe4"
+        },
+        {
+            "indicator": "5G14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "VgwHkkD0qWX"
+        },
+        {
+            "indicator": "5G20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "CXJ1pGL2aDJ"
+        },
+        {
+            "indicator": "5G25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "c7AWzrcHnzn"
+        },
+        {
+            "indicator": "5G35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "BlT0QU9rpmx"
+        },
+        {
+            "indicator": "5G4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "sSqZA3I2RXI"
+        },
+        {
+            "indicator": "5G6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "bjnCa7YmHiU"
+        },
+        {
+            "indicator": "5H0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Zgw8ZHXG1ip"
+        },
+        {
+            "indicator": "5H10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "bdrBuohSSuR"
+        },
+        {
+            "indicator": "5H14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "vhSpeRS2JVr"
+        },
+        {
+            "indicator": "5H20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "OCHFViJZJ7k"
+        },
+        {
+            "indicator": "5H25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "P3bbW1cUXlP"
+        },
+        {
+            "indicator": "5H35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "LqxsyaW5dMV"
+        },
+        {
+            "indicator": "5H4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "IMAzMW2223R"
+        },
+        {
+            "indicator": "5H6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "j0mblJdv9uq"
+        },
+        {
+            "indicator": "Other0to3.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "WhflBl7kKmC"
+        },
+        {
+            "indicator": "Other10to13.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "oRvaTeoPLjB"
+        },
+        {
+            "indicator": "Other14to19.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "YIIuzTpVPUt"
+        },
+        {
+            "indicator": "Other20to24.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "vJfrx0gQifc"
+        },
+        {
+            "indicator": "Other25to34.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "eU9jaRI0LPs"
+        },
+        {
+            "indicator": "Other35plus",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "Jo4I6LSDW8X"
+        },
+        {
+            "indicator": "Other4to5.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "iVpfRosN2F5"
+        },
+        {
+            "indicator": "Other6to9.9",
+            "dataElement": "jYXmqfr7c5y",
+            "comboOption": "IyTx1pafMfg"
+        }
+    ]
+}

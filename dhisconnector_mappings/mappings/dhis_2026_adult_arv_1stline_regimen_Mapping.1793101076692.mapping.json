@@ -1,0 +1,140 @@
+{
+    "name": "dhis_2026_adult_arv_1stline_regimen_Mapping",
+    "periodType": "Monthly",
+    "created": 1793101076692,
+    "dataSetUID": "lIrRoBVgmAA",
+    "periodIndicatorReportGUID": "0a4942a5-df03-4d3f-a490-bdef043c62fc",
+  
+   "elements": [
+        {
+            "indicator": "1f_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "bXvRKBqQ5I5"
+        },
+        {
+            "indicator": "1f_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "hGhC6EDMHz3"
+        },
+        {
+            "indicator": "1k_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "t4Zn6yIP08p"
+        },
+        {
+            "indicator": "1k_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "VWmucH2lDBp"
+        },
+        {
+            "indicator": "1p_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "NLn4OjdjQeM"
+        },
+        {
+            "indicator": "1p_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "dvegvdDVrwV"
+        },
+        {
+            "indicator": "1q_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "isCRXppsG3f"
+        },
+        {
+            "indicator": "1q_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "PdONBWUMLue"
+        },
+        {
+            "indicator": "1c_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "YEJuNykpA2s"
+        },
+        {
+            "indicator": "1c_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "mdZHl7ZTm30"
+        },
+        {
+            "indicator": "1d_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "B9KFINa8BQi"
+        },
+        {
+            "indicator": "1d_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "uOtfkcgJZmK"
+        },
+        {
+            "indicator": "1e_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Fw4acWo1ntw"
+        },
+        {
+            "indicator": "1e_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "asSvOiGA2PC"
+        },
+        {
+            "indicator": "1g_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Exc1vExEiAn"
+        },
+        {
+            "indicator": "1g_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "gOQPLdEgCaT"
+        },
+        {
+            "indicator": "1h_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "FdawJ84XdnJ"
+        },
+        {
+            "indicator": "1h_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "KomvqbzBC6m"
+        },
+        {
+            "indicator": "1j_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "zWZoAycJTka"
+        },
+        {
+            "indicator": "1j_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Q0suxWGjvP9"
+        },
+        {
+            "indicator": "1k_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "t4Zn6yIP08p"
+        },
+        {
+            "indicator": "1k_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "VWmucH2lDBp"
+        },
+        {
+            "indicator": "1m_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "oaFlmpv0gLN"
+        },
+        {
+            "indicator": "1m_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "gdqenDg9yql"
+        },
+        {
+            "indicator": "1n_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "OVGNLy9rABQ"
+        },
+        {
+            "indicator": "1n_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "K1usiGCIFgh"
+        }
+    ]
+}

@@ -1,0 +1,571 @@
+{
+  "name": "dhis_2026_TB Treatment Outcome - Block 1 Mapping",
+  "periodType": "Monthly",
+  "created": 1794393256104,
+  "dataSetUID": "TA9uPQOJlhz",
+  "periodIndicatorReportGUID": "a7cfcef1-57f5-4fbc-8a24-77fac2b219bf",
+  "elements" : [
+    {
+      "indicator": "Adol_compl",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "ReFz8MWl7j5"
+    },
+    {
+      "indicator": "Adol_cured",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "IxcGeEaxTEC"
+    },
+    {
+      "indicator": "Adol_died",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "KCztqFSgdYi"
+    },
+    {
+      "indicator": "Adol_fail",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "SYT49MT6dBa"
+    },
+    {
+      "indicator": "Adol_lost",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "EjZfg1xRm6v"
+    },
+    {
+      "indicator": "Adol_moved",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "Ts7grfoHSNt"
+    },
+    {
+      "indicator": "Adol_nEval",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "FqZuvI1w5Zv"
+    },
+    {
+      "indicator": "Child_comp",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "JCpJ5fcpDu3"
+    },
+    {
+      "indicator": "Child_cure",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "VMnHHsoZbao"
+    },
+    {
+      "indicator": "Child_died",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "IohjswRzYZL"
+    },
+    {
+      "indicator": "Child_fail",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "DSjTBqgkU8C"
+    },
+    {
+      "indicator": "Child_lost",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "TfEVAN8uNRF"
+    },
+    {
+      "indicator": "Child_move",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "OmapEJnCPZe"
+    },
+    {
+      "indicator": "Child_nEva",
+      "dataElement": "KRhXhM3vLCa",
+      "comboOption": "FCcgsJ2zOHw"
+    },
+    {
+      "indicator": "Corr_compl",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "KrpvNlEU5NG"
+    },
+    {
+      "indicator": "Corr_cured",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "AON45KkZH75"
+    },
+    {
+      "indicator": "Corr_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "EbPLW60erDG"
+    },
+    {
+      "indicator": "Corr_faile",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Ycpmc2deJ57"
+    },
+    {
+      "indicator": "Corr_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Vn0wmk9RBlS"
+    },
+    {
+      "indicator": "Corr_moved",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "XU8ygIWKB8a"
+    },
+    {
+      "indicator": "Corr_nEval",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Xka6bFQCzfD"
+    },
+    {
+      "indicator": "FactW_comp",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "SpcawhKtDqq"
+    },
+    {
+      "indicator": "FactW_cure",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "AGIwhrIwq96"
+    },
+    {
+      "indicator": "FactW_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Kgib2jH0Hb7"
+    },
+    {
+      "indicator": "FactW_fail",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "T8lCsa5eBE2"
+    },
+    {
+      "indicator": "FactW_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "ObNoG8seJgp"
+    },
+    {
+      "indicator": "FactW_move",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "EW6tVf8Vt26"
+    },
+    {
+      "indicator": "FactW_nEva",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Cxm7YfG9bar"
+    },
+    {
+      "indicator": "Fmale_comp",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "RUfCl3TI8eL"
+    },
+    {
+      "indicator": "Fmale_cure",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "H3xbsq6Roaf"
+    },
+    {
+      "indicator": "Fmale_died",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "OGi5Bs7mHax"
+    },
+    {
+      "indicator": "Fmale_fail",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "EweHCgqlqCM"
+    },
+    {
+      "indicator": "Fmale_lost",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "YwOFilKEltO"
+    },
+    {
+      "indicator": "Fmale_move",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "MOccx10Moq0"
+    },
+    {
+      "indicator": "Fmale_nEva",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "B7Nl2HvGaiy"
+    },
+    {
+      "indicator": "HCW_compl",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "IuPi6OatV7q"
+    },
+    {
+      "indicator": "HCW_cured",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "JDSush8w2nG"
+    },
+    {
+      "indicator": "HCW_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "ScG6HKgmiDb"
+    },
+    {
+      "indicator": "HCW_failed",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "DenQ5ONdbxH"
+    },
+    {
+      "indicator": "HCW_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "K4SAMzxlb5P"
+    },
+    {
+      "indicator": "HCW_moved",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "CPeUTqRX0Xm"
+    },
+    {
+      "indicator": "HCW_nEvalu",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Dv3HuEZPB7B"
+    },
+    {
+      "indicator": "HHCM_compl",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Vj9NJb9aBI0"
+    },
+    {
+      "indicator": "HHCM_cured",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Mht1qF9Ga8D"
+    },
+    {
+      "indicator": "HHCM_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "PvHT5vOTlgY"
+    },
+    {
+      "indicator": "HHCM_faile",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "XErb4GiPRHY"
+    },
+    {
+      "indicator": "HHCM_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "FT7GUBZEj6Y"
+    },
+    {
+      "indicator": "HHCM_moved",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "MIVwWlE8YbC"
+    },
+    {
+      "indicator": "HHCM_nEval",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "GpksMFh81XW"
+    },
+    {
+      "indicator": "HHXM_compl",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "KR9xjwGrely"
+    },
+    {
+      "indicator": "HHXM_cured",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "OzLizLQI94c"
+    },
+    {
+      "indicator": "HHXM_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "SAN0jlVhAtr"
+    },
+    {
+      "indicator": "HHXM_faile",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "MBDhEnFbkwb"
+    },
+    {
+      "indicator": "HHXM_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "AAvJkIIKjXO"
+    },
+    {
+      "indicator": "HHXM_moved",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "VS3YABQEpHc"
+    },
+    {
+      "indicator": "HHXM_nEval",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "S011NZ8JMxD"
+    },
+    {
+      "indicator": "HIVNeg_com",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "JzigAhjU57B"
+    },
+    {
+      "indicator": "HIVNeg_cur",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "AHeuoP660HE"
+    },
+    {
+      "indicator": "HIVNeg_die",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "SNO3JUDlUBm"
+    },
+    {
+      "indicator": "HIVNeg_fai",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "Qwkdd8qUdT3"
+    },
+    {
+      "indicator": "HIVNeg_los",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "GioSPpk2dpf"
+    },
+    {
+      "indicator": "HIVNeg_mov",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "VSAZ8x4somC"
+    },
+    {
+      "indicator": "HIVNeg_nEv",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "SvHtxL0150m"
+    },
+    {
+      "indicator": "HIVPos_com",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "VsXVCt5XYVc"
+    },
+    {
+      "indicator": "HIVPos_cur",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "XOzcPPaGlmI"
+    },
+    {
+      "indicator": "HIVPos_die",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "YCxYZo1ECkY"
+    },
+    {
+      "indicator": "HIVPos_fai",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "EB7lPfmFdZl"
+    },
+    {
+      "indicator": "HIVPos_los",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "WBT8OCCJNre"
+    },
+    {
+      "indicator": "HIVPos_mov",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "GwGbBnLJRaB"
+    },
+    {
+      "indicator": "HIVPos_nEv",
+      "dataElement": "Tdv97lcxK1u",
+      "comboOption": "CXCAF9gFnio"
+    },
+    {
+      "indicator": "Male_compl",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "YfSO96Qypd8"
+    },
+    {
+      "indicator": "Male_cured",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "RGtCXKYHJYZ"
+    },
+    {
+      "indicator": "Male_died",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "Ylf5FvWuGIa"
+    },
+    {
+      "indicator": "Male_faile",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "DAPNbxT0ON4"
+    },
+    {
+      "indicator": "Male_lost",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "Y3cyocNqG3u"
+    },
+    {
+      "indicator": "Male_moved",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "ARo1ctoReOF"
+    },
+    {
+      "indicator": "Male_nEval",
+      "dataElement": "CXtLqoF78h1",
+      "comboOption": "U6alFfrqoXT"
+    },
+    {
+      "indicator": "Miner_comp",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "ZLb4t6WHyH5"
+    },
+    {
+      "indicator": "Miner_cure",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "I0ynXmBGq5L"
+    },
+    {
+      "indicator": "Miner_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "ZY0kk6R4Lca"
+    },
+    {
+      "indicator": "Miner_fail",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "FL8zBdAOUxa"
+    },
+    {
+      "indicator": "Miner_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "M6ryjesiDRc"
+    },
+    {
+      "indicator": "Miner_move",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "E98SeZQZ1pB"
+    },
+    {
+      "indicator": "Miner_nEva",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "DYttQUbV2hf"
+    },
+    {
+      "indicator": "NwRlp_comp",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "M502biYQeqy"
+    },
+    {
+      "indicator": "NwRlp_cure",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "SOgWkg0XqWV"
+    },
+    {
+      "indicator": "NwRlp_died",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "FExjNaiBAv4"
+    },
+    {
+      "indicator": "NwRlp_fail",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "BH5m8X9VGzG"
+    },
+    {
+      "indicator": "NwRlp_lost",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "VjERRmRgiHg"
+    },
+    {
+      "indicator": "NwRlp_move",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "INdVtCw7BHH"
+    },
+    {
+      "indicator": "NwRlp_nEva",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "VHcqNMAyMIG"
+    },
+    {
+      "indicator": "Ptran_comp",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "JxSbkxsoCBO"
+    },
+    {
+      "indicator": "Ptran_cure",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "DEooTfHiG01"
+    },
+    {
+      "indicator": "Ptran_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "Za51f3ysYPG"
+    },
+    {
+      "indicator": "Ptran_fail",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "K0igIf2HBrk"
+    },
+    {
+      "indicator": "Ptran_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "NlaOC1KmNKg"
+    },
+    {
+      "indicator": "Ptran_move",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "WlR6BrBZ69X"
+    },
+    {
+      "indicator": "Ptran_nEva",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "BeIJDaOibtH"
+    },
+    {
+      "indicator": "Rtrt_comp",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "O96pC9rZypv"
+    },
+    {
+      "indicator": "Rtrt_cured",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "UBs4GM7LEf5"
+    },
+    {
+      "indicator": "Rtrt_died",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "YEm9PYBXtMB"
+    },
+    {
+      "indicator": "Rtrt_faile",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "A6KIRDoMdsQ"
+    },
+    {
+      "indicator": "Rtrt_lost",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "PntctXuVzyT"
+    },
+    {
+      "indicator": "Rtrt_moved",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "PMgBEXMRZYC"
+    },
+    {
+      "indicator": "Rtrt_nEval",
+      "dataElement": "GGDu7G1iOfq",
+      "comboOption": "L7Onkt0T4X9"
+    },
+    {
+      "indicator": "XMine_comp",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "D48vFn5vA4F"
+    },
+    {
+      "indicator": "XMine_cure",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "LAK1b6wJ16x"
+    },
+    {
+      "indicator": "XMine_died",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "DIDIP1fM924"
+    },
+    {
+      "indicator": "XMine_fail",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "V0ni4yRH102"
+    },
+    {
+      "indicator": "XMine_lost",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "X2YbfvG7QjL"
+    },
+    {
+      "indicator": "XMine_move",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "IWvNnVLTR70"
+    },
+    {
+      "indicator": "XMine_nEva",
+      "dataElement": "DHk1nlyUZ6w",
+      "comboOption": "THPwWtCDPaa"
+    }
+  ]
+
+  
+}
