@@ -5,136 +5,136 @@
     "dataSetUID": "lIrRoBVgmAA",
     "periodIndicatorReportGUID": "0a4942a5-df03-4d3f-a490-bdef043c62fc",
   
-    "elements": [
-    {
-      "indicator": "1f_females",
-      "dataElement": "J1fP5rS8wXa",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1f_males",
-      "dataElement": "J1fP5rS8wXa",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1k_females",
-      "dataElement": "aXye773KQ85",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1k_males",
-      "dataElement": "aXye773KQ85",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1p_females",
-      "dataElement": "CfPa2VciKbV",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1p_males",
-      "dataElement": "CfPa2VciKbV",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1q_females",
-      "dataElement": "kIeg1DOz9AQ",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1q_males",
-      "dataElement": "kIeg1DOz9AQ",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1c_females",
-      "dataElement": "weFGsSSmqfr",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1c_males",
-      "dataElement": "weFGsSSmqfr",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1d_females",
-      "dataElement": "Y8YL6CDHloW",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1d_males",
-      "dataElement": "Y8YL6CDHloW",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1e_females",
-      "dataElement": "CGKSBLjYdWF",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1e_males",
-      "dataElement": "CGKSBLjYdWF",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1g_females",
-      "dataElement": "sfI3Zfdz0Wx",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1g_males",
-      "dataElement": "sfI3Zfdz0Wx",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1h_females",
-      "dataElement": "Kc2KAPZa7R6",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1h_males",
-      "dataElement": "Kc2KAPZa7R6",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1j_females",
-      "dataElement": "oXPvNhNjc23",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1j_males",
-      "dataElement": "oXPvNhNjc23",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1k_females",
-      "dataElement": "aXye773KQ85",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1k_males",
-      "dataElement": "aXye773KQ85",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1m_females",
-      "dataElement": "L1mR7tU2yZc",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1m_males",
-      "dataElement": "L1mR7tU2yZc",
-      "comboOption": "jMG0MhcxeSF"
-    },
-    {
-      "indicator": "1n_females",
-      "dataElement": "hNIXEDDj37N",
-      "comboOption": "DjT4ax5KbQM"
-    },
-    {
-      "indicator": "1n_males",
-      "dataElement": "hNIXEDDj37N",
-      "comboOption": "jMG0MhcxeSF"
-    }
-  ]
+   "elements": [
+        {
+            "indicator": "1f_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "bXvRKBqQ5I5"
+        },
+        {
+            "indicator": "1f_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "hGhC6EDMHz3"
+        },
+        {
+            "indicator": "1k_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "t4Zn6yIP08p"
+        },
+        {
+            "indicator": "1k_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "VWmucH2lDBp"
+        },
+        {
+            "indicator": "1p_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "NLn4OjdjQeM"
+        },
+        {
+            "indicator": "1p_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "dvegvdDVrwV"
+        },
+        {
+            "indicator": "1q_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "isCRXppsG3f"
+        },
+        {
+            "indicator": "1q_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "PdONBWUMLue"
+        },
+        {
+            "indicator": "1c_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "YEJuNykpA2s"
+        },
+        {
+            "indicator": "1c_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "mdZHl7ZTm30"
+        },
+        {
+            "indicator": "1d_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "B9KFINa8BQi"
+        },
+        {
+            "indicator": "1d_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "uOtfkcgJZmK"
+        },
+        {
+            "indicator": "1e_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Fw4acWo1ntw"
+        },
+        {
+            "indicator": "1e_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "asSvOiGA2PC"
+        },
+        {
+            "indicator": "1g_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Exc1vExEiAn"
+        },
+        {
+            "indicator": "1g_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "gOQPLdEgCaT"
+        },
+        {
+            "indicator": "1h_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "FdawJ84XdnJ"
+        },
+        {
+            "indicator": "1h_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "KomvqbzBC6m"
+        },
+        {
+            "indicator": "1j_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "zWZoAycJTka"
+        },
+        {
+            "indicator": "1j_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "Q0suxWGjvP9"
+        },
+        {
+            "indicator": "1k_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "t4Zn6yIP08p"
+        },
+        {
+            "indicator": "1k_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "VWmucH2lDBp"
+        },
+        {
+            "indicator": "1m_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "oaFlmpv0gLN"
+        },
+        {
+            "indicator": "1m_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "gdqenDg9yql"
+        },
+        {
+            "indicator": "1n_females",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "OVGNLy9rABQ"
+        },
+        {
+            "indicator": "1n_males",
+            "dataElement": "Hh7Hf4pldaB",
+            "comboOption": "K1usiGCIFgh"
+        }
+    ]
 }

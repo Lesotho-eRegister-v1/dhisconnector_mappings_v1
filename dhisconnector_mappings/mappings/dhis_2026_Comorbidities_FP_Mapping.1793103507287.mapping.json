@@ -4,76 +4,81 @@
     "created": 1793103507287,
     "dataSetUID": "lIrRoBVgmAA",
     "periodIndicatorReportGUID": "a51f0de6-fa04-4b16-aa3b-24f4a74c1cea",
+
     "elements": [
         {
             "indicator": "InjecNew",
-            "dataElement": "AQgishA7Qwt",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "WyURlQknDa4"
         },
         {
             "indicator": "InjecRev",
-            "dataElement": "AQgishA7Qwt",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "PfFvC6DoUdM"
         },
         {
             "indicator": "condomsNew",
-            "dataElement": "INquc7WqhtY",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Jdl94J3Xr8B"
         },
         {
             "indicator": "condomsRev",
-            "dataElement": "INquc7WqhtY",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Jx082lB2Fnu"
         },
         {
             "indicator": "implantNew",
-            "dataElement": "HiO9P0jQchz",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "AtuRkDVW0Za"
         },
         {
             "indicator": "implantRev",
-            "dataElement": "HiO9P0jQchz",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "xc9oki87eTn"
         },
         {
             "indicator": "iucdNew",
-            "dataElement": "dejlfQIDL5S",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "eYlYVrQ5k8o"
         },
         {
             "indicator": "iucdRev",
-            "dataElement": "dejlfQIDL5S",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "pKmN6V6kNxE"
         },
         {
             "indicator": "otherFPNew",
-            "dataElement": "jwV1MfKR8cT",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "cxmAN8yxAsu"
         },
         {
             "indicator": "otherFPRev",
-            "dataElement": "jwV1MfKR8cT",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "Cm5RW5vDDBE"
         },
         {
             "indicator": "pillsNew",
-            "dataElement": "O3doysIAL9p",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "IIEbXogQluZ"
         },
         {
             "indicator": "pillsRev",
-            "dataElement": "O3doysIAL9p",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "j4Uig0TGJ6L"
         },
         {
             "indicator": "FcondomNew",
-            "dataElement": "vNpIH0zWFOL",
-            "comboOption": "nbzjuzpC711"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "wJqXNOhC86B"
         },
         {
             "indicator": "FcondomRev",
-            "dataElement": "vNpIH0zWFOL",
-            "comboOption": "Rntw6a3ypmk"
+            "dataElement": "giMoy2Sz7aT",
+            "comboOption": "cwqE0DyZzOh"
         }
     ]
+
+
+    
+    
 }

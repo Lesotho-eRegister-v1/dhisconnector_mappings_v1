@@ -4,248 +4,248 @@
     "created": 1793101326090,
     "dataSetUID": "lIrRoBVgmAA",
     "periodIndicatorReportGUID": "2cb1c8c3-e6db-44f2-86ff-55e40adae09a",
- 
+
     "elements": [
         {
-          "indicator": "3c_<30kg_F",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3c_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "egx5Blmx5fs"
         },
         {
-          "indicator": "3c_<30kg_M",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3c_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "QT7wKGzBNJd"
         },
         {
-          "indicator": "3c_to40kgF",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3c_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "yoRk4jXG22b"
         },
         {
-          "indicator": "3c_to40kgM",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3c_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "SYU2lLitYUo"
         },
         {
-          "indicator": "3c_40kg+F",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3c_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "cCEx0yLNN0w"
         },
         {
-          "indicator": "3c_40kg+M",
-          "dataElement": "sKu22npDir4",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3c_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "WFQZ6XWhf4d"
         },
         {
-          "indicator": "3a_<30kg_F",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3a_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "tkPjTab1tOK"
         },
         {
-          "indicator": "3a_<30kg_M",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3a_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "ZVBcMtv1Ne8"
         },
         {
-          "indicator": "3a_to40kgF",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3a_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "MTbdr4h0NBX"
         },
         {
-          "indicator": "3a_to40kgM",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3a_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "ZVpuqhgUwzZ"
         },
         {
-          "indicator": "3a_40kg+F",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3a_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "JmMWtKpaKje"
         },
         {
-          "indicator": "3a_40kg+M",
-          "dataElement": "Ufpd4dxHFTj",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3a_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "jHGFLE5qT8j"
         },
         {
-          "indicator": "3b_<30kg_F",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3b_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "cT9edhb5GFu"
         },
         {
-          "indicator": "3b_<30kg_M",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3b_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "AU5lwJoUV3Q"
         },
         {
-          "indicator": "3b_to40kgF",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3b_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "rPvYY8gFEGd"
         },
         {
-          "indicator": "3b_to40kgM",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3b_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "LvFHVaMmES9"
         },
         {
-          "indicator": "3b_40kg+F",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3b_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "ixi7rmPS7dw"
         },
         {
-          "indicator": "3b_40kg+M",
-          "dataElement": "KNln6MGBgCm",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3b_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "GefrR2Wxo2r"
         },
         {
-          "indicator": "3d_<30kg_F",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3d_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "QUO8zfeEthH"
         },
         {
-          "indicator": "3d_<30kg_M",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3d_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "gFXIVfMawcR"
         },
         {
-          "indicator": "3d_to40kgF",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3d_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "Xa8EluyiDOn"
         },
         {
-          "indicator": "3d_to40kgM",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3d_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "cmk9Fyapeut"
         },
         {
-          "indicator": "3d_40kg+F",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3d_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "geyuTJPsyEP"
         },
         {
-          "indicator": "3d_40kg+M",
-          "dataElement": "jgVyP5JE9y2",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3d_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "q2fsMkm0bDY"
         },
         {
-          "indicator": "3e_<30kg_F",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3e_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "D6NeKi9GkQ1"
         },
         {
-          "indicator": "3e_<30kg_M",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3e_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "HQ2NBmxdBDG"
         },
         {
-          "indicator": "3e_to40kgF",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3e_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "Dku2rOxzk4i"
         },
         {
-          "indicator": "3e_to40kgM",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3e_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "bdUIfCq2hjG"
         },
         {
-          "indicator": "3e_40kg+F",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3e_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "AsbSK4dOKKn"
         },
         {
-          "indicator": "3e_40kg+M",
-          "dataElement": "CQ6L84MuLmN",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3e_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "IaX8WK3uIEn"
         },
         {
-          "indicator": "3f_<30kg_F",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3f_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "yBQg2QjvVAD"
         },
         {
-          "indicator": "3f_<30kg_M",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3f_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "xaVxIU6s8dP"
         },
         {
-          "indicator": "3f_to40kgF",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3f_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "KWTnaYuoW8M"
         },
         {
-          "indicator": "3f_to40kgM",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3f_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "XP0JBIbLXKV"
         },
         {
-          "indicator": "3f_40kg+F",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3f_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "WXVZ3k3isgN"
         },
         {
-          "indicator": "3f_40kg+M",
-          "dataElement": "XqV0g73t0Di",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3f_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "wELN841Kd83"
         },
         {
-          "indicator": "3g_<30kg_F",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3g_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "ZjMS5Qzdtem"
         },
         {
-          "indicator": "3g_<30kg_M",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3g_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "iPFvdPecajz"
         },
         {
-          "indicator": "3g_to40kgF",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3g_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "opOp1srbgK0"
         },
         {
-          "indicator": "3g_to40kgM",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3g_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "Uz7PHs2DXQm"
         },
         {
-          "indicator": "3g_40kg+F",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3g_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "f46Z1DcyoTM"
         },
         {
-          "indicator": "3g_40kg+M",
-          "dataElement": "RQbYw9fYx5U",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3g_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "xs1kUTKcYR6"
         },
         {
-          "indicator": "3h_<30kg_F",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "ODAqhHGvs5Y"
+            "indicator": "3h_<30kg_F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "nmMNu7bfAuB"
         },
         {
-          "indicator": "3h_<30kg_M",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "nblf9aDgbO1"
+            "indicator": "3h_<30kg_M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "w4smdjHl6XU"
         },
         {
-          "indicator": "3h_to40kgF",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "sNkAuyNEzE5"
+            "indicator": "3h_to40kgF",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "XM3n7rXKVcX"
         },
         {
-          "indicator": "3h_to40kgM",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "p0gpVcN1DRY"
+            "indicator": "3h_to40kgM",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "wW7nDWXpuFt"
         },
         {
-          "indicator": "3h_40kg+F",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "L6mfGF1VFjF"
+            "indicator": "3h_40kg+F",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "ljL3AN6WLfF"
         },
         {
-          "indicator": "3h_40kg+M",
-          "dataElement": "OuUCumldBmX",
-          "comboOption": "XNp8uo1fy06"
+            "indicator": "3h_40kg+M",
+            "dataElement": "SgvnDdPOTSa",
+            "comboOption": "FqEB3aEqSIX"
         }
-      ]
-
+    ]
+ 
 }
